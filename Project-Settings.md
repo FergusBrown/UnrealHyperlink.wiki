@@ -24,7 +24,7 @@ For example, here we've changed the identidier to "V" so now if we wanted to cop
 
 The project identifier is pulled from your project name by default. This is used to ensure only links for your project are serviced. See below how the link has "/Lyra/" after the port number. When a link is clicked this is matched with what is set for project identifier and if it matches then the link is executed. 
 
-http://localhost:10416/Lyra/{"class":"/Script/CoreUObject.Class'/Script/HyperlinkEditor.HyperlinkEdit'","definitionPayload":{"name":"/Game/B_LyraGameInstance"}}
+http://localhost:10416/Lyra/{"class":"/Script/CoreUObject.Class'/Script/HyperlinkEditor.HyperlinkEdit'","definitionPayload":{"name":"/Game/B_LyraGameInstance"}}](http://localhost:10416/Lyra/%7B%22class%22%3A%22/Script/CoreUObject.Class%27/Script/Hyperlink.HyperlinkEdit%27%22%2C%22definitionPayload%22%3A%7B%22name%22%3A%22/Game/B_LyraGameInstance%22%7D%7D
 
 ## Local Server Port
 
